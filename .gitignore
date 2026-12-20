@@ -1,0 +1,6 @@
+*.db
+*.db-shm
+*.db-wal
+*.exe
+wallet-api
+ARCHITECTURE.md

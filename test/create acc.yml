@@ -1,0 +1,22 @@
+info:
+  name: create acc
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/accounts
+  body:
+    type: json
+    data: |-
+      {
+        "name":"elon"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
