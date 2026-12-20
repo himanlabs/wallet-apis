@@ -4,3 +4,5 @@
 *.exe
 wallet-api
 ARCHITECTURE.md
+
+api-test-curls
